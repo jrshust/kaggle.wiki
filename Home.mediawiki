@@ -1,4 +1,13 @@
 === Ngrams Infomation here ===
+Simple method to begin
+*Compute the n-grams (w/o any additional information) of each file
+<code>
+{
+   "ngram1": [7,10,3],
+   "ngram2": [0,10,0],
+   "ngram3": [3,0,7]
+}
+</code>
 
 === Mutual Information ===
 Mutual information equation (from Wikipedia):
@@ -13,3 +22,6 @@ I(X;Y) = \sum_{y \in Y} \sum_{x \in X}
 
 where p(x,y) is the joint probability distribution function of X and Y, and p(x) and p(y) are the marginal probability distribution functions of X and Y respectively.
 
+=== Information about training/validation ===
+*Training examples, Validation examples? Test examples?
+**How will we pick these?
