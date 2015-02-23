@@ -1,0 +1,15 @@
+=== Ngrams Infomation here ===
+
+=== Mutual Information ===
+Mutual information equation (from Wikipedia):
+
+Formally, the mutual information of two discrete random variables ''X'' and ''Y'' can be defined as:
+
+<math> 
+I(X;Y) = \sum_{y \in Y} \sum_{x \in X} 
+                 p(x,y) \log{ \left(\frac{p(x,y)}{p(x)\,p(y)}
+                              \right) }, \,\!
+</math>
+
+where p(x,y) is the joint probability distribution function of X and Y, and p(x) and p(y) are the marginal probability distribution functions of X and Y respectively.
+
